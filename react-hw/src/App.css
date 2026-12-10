@@ -1,7 +1,51 @@
+#root {
+  width: 100%;
+}
+
 .container {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 100vh;
-  width: 100vw;
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 1.25rem;
+  background: #eef2f6;
+  color: #182c40;
+}
+
+.task-card {
+  box-sizing: border-box;
+  width: min(100%, 34rem);
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  border: 1px solid #d6dee7;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.task-card h1 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.6rem, 5vw, 2.25rem);
+}
+
+.task-card h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  overflow-wrap: anywhere;
+}
+
+.task-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.5rem 1rem;
+  margin: 1rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid #d6dee7;
+}
+
+.task-details dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.task-error {
+  color: #a12225;
 }

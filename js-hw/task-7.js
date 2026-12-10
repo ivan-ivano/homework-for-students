@@ -12,4 +12,9 @@ function subtract(x, y) {
     return x - y;
 }
 
+function calculate(x, y, callback) {
+    return callback(x, y);
+}
 
+console.log(calculate(8, 3, add));
+console.log(calculate(8, 3, subtract));

@@ -4,7 +4,12 @@
     Створи інтерфейс Car і типізуй цей масив.
 */
 
-const cars = [
+export interface Car {
+    name: string;
+    price: number;
+}
+
+export const cars: Car[] = [
     { name: "BMW", price: 85000 },
     { name: "Porsche", price: 130000 },
     { name: "Audi", price: 80000 },

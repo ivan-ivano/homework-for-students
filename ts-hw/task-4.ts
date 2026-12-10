@@ -3,6 +3,6 @@
     Типізувати функцію add, яка приймає два числа і повертає число.
 */
 
-function add(a, b) {
+export function add(a: number, b: number): number {
     return a + b;
 }
